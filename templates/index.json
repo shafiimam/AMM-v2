@@ -15,6 +15,7 @@
         "image_KNF3UK": {
           "type": "image",
           "name": "BLACK FRIDAY",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/IMG_0390.jpg",
             "mobile_image": "shopify://shop_images/IMG_0391.jpg",
