@@ -240,6 +240,7 @@
       "blocks": {
         "ai_gen_block_701fe62_GyWypz": {
           "type": "ai_gen_block_701fe62",
+          "disabled": true,
           "settings": {
             "image_1": "shopify://shop_images/AMM-TWG_Classics_Sale_FEED2.jpg",
             "image_1_alt": "",
@@ -1275,12 +1276,12 @@
   "order": [
     "slideshow_QGYQ6e",
     "blocks_NWMCyp",
+    "media_grid_tM6W3f",
     "17956390958df22801",
     "178777566323e3268e",
     "blocks_twxA67",
     "slideshow_fMBBbY",
     "featured_collections_EFnetB",
-    "media_grid_tM6W3f",
     "media_grid_hGNm7z",
     "media_grid_9rfpiy",
     "featureed_image_and_products_DcwRQX",
