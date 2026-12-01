@@ -12,27 +12,55 @@
     "slideshow_QGYQ6e": {
       "type": "slideshow",
       "blocks": {
-        "image_KNF3UK": {
+        "image_QwRebk": {
           "type": "image",
-          "name": "BLACK FRIDAY",
-          "disabled": true,
+          "name": "THUG CLUB",
           "settings": {
-            "image": "shopify://shop_images/IMG_0390.jpg",
-            "mobile_image": "shopify://shop_images/IMG_0391.jpg",
-            "subheading": "<p><strong>USE CODE: \"CLASSICS\"</strong></p>",
-            "subheading_size": 26,
-            "title": "",
-            "title_size": 35,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-end-center sm:text-center",
-            "content_max_width": 760,
+            "image": "shopify://shop_images/IMG_0576.jpg",
+            "mobile_image": "shopify://shop_images/IMG_0577.jpg",
+            "subheading": "",
+            "subheading_size": 24,
+            "title": "<p><strong>THUG CLUB</strong></p>",
+            "title_size": 48,
+            "mobile_text_position": "place-self-end-center text-center",
+            "desktop_text_position": "sm:place-self-end sm:text-end",
+            "content_max_width": 820,
             "button_1_text": "SHOP NOW",
-            "button_1_link": "shopify://collections/amm-sneaker-collection",
+            "button_1_link": "shopify://collections/thug-club",
             "button_1_style": "solid",
-            "button_1_background": "#4b2d31",
+            "button_1_background": "#504f5f",
             "button_1_text_color": "#ffffff",
             "button_2_text": "",
-            "button_2_link": "shopify://collections/amm-sneaker-collection",
+            "button_2_link": "shopify://collections/thug-club",
+            "button_2_style": "outline",
+            "button_2_background": "#ffffff",
+            "button_2_text_color": "#ff0000",
+            "background": "",
+            "background_opacity": 50,
+            "text_color": "#ffffff",
+            "border_color": "",
+            "gradient_overlay": ""
+          }
+        },
+        "image_BPcgHY": {
+          "type": "image",
+          "name": "JIYONGKIM",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0575.jpg",
+            "subheading": "",
+            "subheading_size": 21,
+            "title": "<p><strong>JIYONGKIM</strong></p>",
+            "title_size": 48,
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "content_max_width": 780,
+            "button_1_text": "SHOP NOW",
+            "button_1_link": "shopify://collections/jiyongkim",
+            "button_1_style": "outline",
+            "button_1_background": "#AAB3B5",
+            "button_1_text_color": "#000000",
+            "button_2_text": "",
+            "button_2_link": "shopify://collections/jiyongkim",
             "button_2_style": "outline",
             "button_2_background": "#ffffff",
             "button_2_text_color": "#000000",
@@ -72,58 +100,27 @@
             "gradient_overlay": ""
           }
         },
-        "image_QwRebk": {
+        "image_KNF3UK": {
           "type": "image",
-          "name": "NB SMU 950",
+          "name": "BLACK FRIDAY",
           "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/IMG_9590.jpg",
-            "mobile_image": "shopify://shop_images/IMG_9593.jpg",
-            "subheading": "",
-            "subheading_size": 24,
-            "title": "<p><strong>NEW BALANCE x TWG SMU 950</strong></p>",
-            "title_size": 46,
+            "image": "shopify://shop_images/IMG_0390.jpg",
+            "mobile_image": "shopify://shop_images/IMG_0391.jpg",
+            "subheading": "<p><strong>USE CODE: \"CLASSICS\"</strong></p>",
+            "subheading_size": 26,
+            "title": "",
+            "title_size": 35,
             "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "content_max_width": 820,
+            "desktop_text_position": "sm:place-self-end-center sm:text-center",
+            "content_max_width": 760,
             "button_1_text": "SHOP NOW",
-            "button_1_link": "https://www.a-ma-maniere.com/products/new-balance-x-twg-smu-950",
+            "button_1_link": "shopify://collections/amm-sneaker-collection",
             "button_1_style": "solid",
-            "button_1_background": "#504f5f",
+            "button_1_background": "#4b2d31",
             "button_1_text_color": "#ffffff",
             "button_2_text": "",
-            "button_2_link": "",
-            "button_2_style": "outline",
-            "button_2_background": "#ffffff",
-            "button_2_text_color": "#ff0000",
-            "background": "",
-            "background_opacity": 50,
-            "text_color": "#ffffff",
-            "border_color": "",
-            "gradient_overlay": ""
-          }
-        },
-        "image_BPcgHY": {
-          "type": "image",
-          "name": "ADIDAS DND HALLOWEEN",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/IMG_8938.jpg",
-            "mobile_image": "shopify://shop_images/IMG_8939.jpg",
-            "subheading": "",
-            "subheading_size": 21,
-            "title": "<p><strong>ADIDAS DND HALLOWEEN CANDY PACK</strong></p>",
-            "title_size": 40,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "content_max_width": 780,
-            "button_1_text": "SHOP NOW",
-            "button_1_link": "shopify://collections/adidas-dnd",
-            "button_1_style": "solid",
-            "button_1_background": "#75a06b",
-            "button_1_text_color": "#000000",
-            "button_2_text": "",
-            "button_2_link": "",
+            "button_2_link": "shopify://collections/amm-sneaker-collection",
             "button_2_style": "outline",
             "button_2_background": "#ffffff",
             "button_2_text_color": "#000000",
@@ -197,10 +194,10 @@
         }
       },
       "block_order": [
-        "image_KNF3UK",
-        "video_TU77m7",
         "image_QwRebk",
         "image_BPcgHY",
+        "video_TU77m7",
+        "image_KNF3UK",
         "image_mH3cGU",
         "image_KqHhpy"
       ],
@@ -234,6 +231,85 @@
       ],
       "name": "Spacer",
       "settings": {}
+    },
+    "media_grid_tM6W3f": {
+      "type": "media-grid",
+      "blocks": {
+        "image_hFPkyC": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/rick1.png",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "<strong>RICK OWENS</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "SHOP NOW",
+            "link_url": "shopify://collections/rick-owens",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_7w9enX": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/IMG_9906.jpg",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "<strong>ADIDAS DND PATCHWORK DENIM</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "SHOP NOW",
+            "link_url": "shopify://collections/adidas-dnd",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#ffffff",
+            "overlay_opacity": 0
+          }
+        },
+        "image_kabC3n": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/darkpark.png",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "<strong>darkpark</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "shop now",
+            "link_url": "shopify://collections/darkpark",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_hFPkyC",
+        "image_7w9enX",
+        "image_kabC3n"
+      ],
+      "custom_css": [
+        "h2 {font-size: 42px;}"
+      ],
+      "name": "TRI BRAND SEC",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "desktop_row_height": 450,
+        "mobile_row_height": 420,
+        "section_width": "full",
+        "spacing": "xs",
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
     },
     "17956390958df22801": {
       "type": "_blocks",
@@ -413,85 +489,6 @@
         "horizontal_spacing_factor": 0.8,
         "vertical_spacing_factor": 1,
         "subheading": ""
-      }
-    },
-    "media_grid_tM6W3f": {
-      "type": "media-grid",
-      "blocks": {
-        "image_hFPkyC": {
-          "type": "image",
-          "settings": {
-            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
-            "image": "shopify://shop_images/rick1.png",
-            "column_count": "4",
-            "row_count": 2,
-            "title": "<strong>RICK OWENS</strong>",
-            "heading_tag": "h2",
-            "content": "",
-            "link_text": "SHOP NOW",
-            "link_url": "shopify://collections/rick-owens",
-            "link_style": "solid",
-            "text_position": "place-self-center text-center",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "image_7w9enX": {
-          "type": "image",
-          "settings": {
-            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
-            "image": "shopify://shop_images/IMG_9906.jpg",
-            "column_count": "4",
-            "row_count": 2,
-            "title": "<strong>ADIDAS DND PATCHWORK DENIM</strong>",
-            "heading_tag": "h2",
-            "content": "",
-            "link_text": "SHOP NOW",
-            "link_url": "shopify://collections/adidas-dnd",
-            "link_style": "solid",
-            "text_position": "place-self-center text-center",
-            "overlay_color": "#ffffff",
-            "overlay_opacity": 0
-          }
-        },
-        "image_kabC3n": {
-          "type": "image",
-          "settings": {
-            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
-            "image": "shopify://shop_images/darkpark.png",
-            "column_count": "4",
-            "row_count": 2,
-            "title": "<strong>darkpark</strong>",
-            "heading_tag": "h2",
-            "content": "",
-            "link_text": "shop now",
-            "link_url": "shopify://collections/darkpark",
-            "link_style": "solid",
-            "text_position": "place-self-center text-center",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        }
-      },
-      "block_order": [
-        "image_hFPkyC",
-        "image_7w9enX",
-        "image_kabC3n"
-      ],
-      "custom_css": [
-        "h2 {font-size: 42px;}"
-      ],
-      "name": "TRI BRAND SEC",
-      "settings": {
-        "color_scheme": "",
-        "separate_section_with_border": false,
-        "desktop_row_height": 450,
-        "mobile_row_height": 420,
-        "section_width": "full",
-        "spacing": "xs",
-        "subheading": "",
-        "title": "",
-        "content": ""
       }
     },
     "media_grid_hGNm7z": {
