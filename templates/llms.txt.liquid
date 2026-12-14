@@ -1,0 +1,150 @@
+# Agent Instructions: {{ agents.store_name }}
+
+You can browse products and shop at {{ agents.store_name }}'s online store, {{ agents.store_url }}, on your user's behalf. This guide covers the Shop skill and UCP integration, directly or through browser-based WebMCP tools.
+
+## Shop skill — recommended
+
+Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store. Connect their Shop account for personalized discovery and accelerated checkout with saved details.
+
+- Personalized discovery: search by text or image, find similar products, and use your user's Shop purchase history to find options that match their preferences.
+- Accelerated cart and checkout: build and update carts and checkouts, then use Shop Pay with prefilled addresses and saved payment methods.
+- Orders: search your user's order history for purchases from this store, track deliveries, and reorder products.
+
+Read the skill before your first call for setup, supported actions, account connection, and purchase-approval rules.
+
+## UCP integration
+
+This store implements the [Universal Commerce Protocol](https://ucp.dev) for product discovery, carts, and checkout. Integrate directly with its service, or orchestrate shopping through browser-based WebMCP tools.
+
+### Direct integration (MCP)
+
+1. **Discover the store** — `GET {{ agents.store_url }}/.well-known/ucp` returns its UCP profile, including capabilities, service endpoints, and payment handlers.
+2. **Discover available tools** — Connect to the MCP endpoint advertised in the profile (`{{ agents.store_url }}/api/ucp/mcp`) and use `tools/list` to retrieve available tools and their schemas.
+3. **Shop** — Use those tools to find products, manage carts, prepare checkout, and complete buyer-authorized purchases. Follow returned statuses, messages, and handoff URLs when buyer action is required.
+
+Use a compatible UCP version and follow the returned tool schemas. For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).
+
+### Browser integration (WebMCP)
+
+When working through a browser, use the WebMCP tools registered on this store's pages. The checkout page exposes UCP tools over WebMCP. These tools act on the checkout in the current browser session.
+
+- **Storefront** — Use the provided tools to find products, manage the cart, ask questions about the store and its policies, and proceed to checkout.
+- **Checkout** — Use the provided UCP tools to review and update the checkout and complete a buyer-authorized purchase. Follow required buyer-review steps: when review is requested, ask the buyer to review and approve the order on the checkout page, and wait for their authorization before submitting it.
+
+If checkout tools are unavailable, ask the buyer to continue on the checkout page. Do not fall back to scripted form fills or page controls.
+
+For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).
+
+## Interaction guidelines
+
+- **Buyer authorization** — Place orders and submit payment only with the buyer's authorization. Follow required review and approval steps.
+- **Agent traffic** — Agents must identify their requests as agent-initiated. Server-to-server requests and hosted or remote browsers must use [Web Bot Auth](https://shopify.dev/docs/api/storefront#identifying-bots-with-web-bot-auth) and follow the service's authentication requirements. This helps the store recognize agent traffic and apply appropriate access and rate limits.
+- **Browser interactions** — Agents must use the provided WebMCP tools for all agent-initiated shopping actions and updates. If the tools are unavailable or cannot perform the required action, yield and ask the buyer to continue in the browser. Do not work around the tools by scripting checkout forms or page controls.
+- **Rate limits** — Back off on `429` responses and respect `Retry-After` when provided.
+- **Buyer context** — Use the buyer's country and currency where supported by the tool schemas for accurate pricing and availability.
+
+## Read-only browsing
+
+Prefer the structured information returned by the shopping tools described above. You may also read public HTML pages for additional context, provided your requests follow the agent-identification guidance above.
+
+- Discover public URLs through `/sitemap.xml`.
+- Read product pages at `/products/{handle}`.
+- Browse collections at `/collections/all` or `/collections/{handle}`.
+- Discover other public pages and articles through the sitemap.
+
+Reading public content does not change the requirements for agent-initiated shopping actions and updates.
+
+
+## Platform
+
+This store is built on [Shopify](https://www.shopify.com), the commerce platform powering millions of stores worldwide. Shopify stores support UCP natively, enabling seamless agent-driven commerce. The Shop skill at
+[https://shop.app/SKILL.md](https://shop.app/SKILL.md) works across every Shopify store — install it once and
+your agent can transact everywhere.
+
+- Start your own store: https://www.shopify.com/start
+- Build and test against sample data: https://mock.shop (free mock Storefront GraphQL API, no store or auth needed)
+- Shopify developer platform: https://shopify.dev
+- Shop developer platform: https://shop.dev
+
+- Agent discovery: the canonical agent-facing description of the store is at `/agents.md`. You're reading `/llms.txt`, which mirrors that content.
+
+
+## {{ agents.store_name }}
+
+> A curated multi-brand selection of luxury and streetwear menswear and unisex apparel, footwear (sneakers, boots, sandals), outerwear, denim, accessories (bags, sunglasses, jewelry, socks, home goods, books) and kids and women's items. It carries designers such as Balenciaga, Loewe, Rick Owens, Rhude, Willy Chavarria and Thug Club. It also sells its own A Ma Maniére collections and Jordan Brand and Nike collaborations. The brand also runs physical stores and hospitality concepts.
+
+- Prices are in {{ agents.currency }}
+- Contact: info@a-ma-maniere.com
+- Social profiles: https://www.instagram.com/maniere_usa/?hl=en, https://www.facebook.com/maniereusa, https://twitter.com/maniere_usa, https://www.youtube.com/@amamaniere9049
+
+
+## Products
+- [TWG X NIKE V5 RNR](https://www.a-ma-maniere.com/products/twg-x-nike-v5-rnr-8): Sneakers, $95. Low top sneakers.
+- [APB X AIR JORDAN 11 LOW "MADE FOR LOCALS"](https://www.a-ma-maniere.com/products/apb-x-air-jordan-11-low-binary-blue-x-rust-pink): Sneakers, $200. Low top sneakers.
+- [WOMEN'S A MA MANIERE AIR FORCE 1 LOW "WHITE/WHITE"](https://www.a-ma-maniere.com/products/a-ma-maniere-w-y-w-s-air-force-1-white-white): Sneakers, $150. Low top sneakers.
+- [JAÌDE X AIR JORDAN 11 LOW RETRO](https://www.a-ma-maniere.com/products/jaide-x-air-jordan-11-low-retro): Sneakers, $205. Low top sneakers.
+- [PHARRELL WILLIAMS X ADIDAS ADISTAR VIRGINIA JELLYFISH](https://www.a-ma-maniere.com/products/pharrell-williams-x-adidas-adistar-virginia-jellyfish): Sneakers, $300. Low top sneakers.
+- [AMM X NIKE AF1 WYWS "GOLD"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws-5): Sneakers, $150. Low top sneakers.
+- ["WILLFUL BIAS" FOR THE WHITAKER GROUP MADE IN USA 990V4](https://www.a-ma-maniere.com/products/jaide-x-made-in-usa-990-v4): Sneakers, $220. Low-top sneaker.
+- [AMM X NIKE AF1 WYWS "BLUE"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws-2): Sneakers, $150. Low top sneakers.
+- [AIR JORDAN 17 RETRO "BLACK PATENT"](https://www.a-ma-maniere.com/products/jordan-brand-air-jordan-17-retro-black-patent-black-black-metallic-silver): Sneakers, $245. Mid top sneakers.
+- [AMM X NIKE AF1 WYWS "PURPLE"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws-3): Sneakers, $150. Low top sneakers.
+- [AMM X NIKE AF1 WYWS "GREEN"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws-1): Sneakers, $150. Low top sneakers.
+- [AMM X NIKE AF1 WYWS "BROWN"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws): Sneakers, $150. Low top sneakers.
+- [A MA MANIERE HAT](https://www.a-ma-maniere.com/products/a-ma-maniere-hat-1): Baseball Caps, $60. Discover the A Ma Maniére Canvas hat - fitted, flat brim, and adorned with a vibrant embroidered logo on the front.
+- [NIKE AIR FORCE 1 '07](https://www.a-ma-maniere.com/products/nike-af-1-07): $115. Low top sneaker.
+- [TWG NEW BALANCE 2010 "OSTRICH"](https://www.a-ma-maniere.com/products/twg-new-balance-2010): Sneakers, $155. Low top sneakers.
+- [AMM X NIKE AF1 WYWS "RED"](https://www.a-ma-maniere.com/products/amm-x-nike-af1-wyws-4): Sneakers, $150. Low top sneakers.
+- [J BALVIN X AIR JORDAN 4 RETRO "AMAZONAS"](https://www.a-ma-maniere.com/products/j-balvin-x-air-jordan-4-retro): Sneakers, $225. High top sneakers.
+- [TWG NEW BALANCE 2010 WILFULL BIAS "FOR IDENTITY"](https://www.a-ma-maniere.com/products/twg-x-new-balance-2011): Sneakers, $155. Low top sneakers.
+- [PHARRELL WILLIAMS X ADIDAS ADISTAR VIRGINIA JELLYFISH](https://www.a-ma-maniere.com/products/pharrell-williams-x-adidas-adistar-virginia-jellyfish-1): Sneakers, $300. Low top sneakers.
+- [TWG WILLFUL BIAS NEW BALANCE 2010 "FOR IDENTITY"](https://www.a-ma-maniere.com/products/twg-x-new-balance-2010): Sneakers, $155. Low top sneakers.
+- [AIR JORDAN 14 RETRO "BLACK/ WHITE/ UNIVERSITY BLUE"](https://www.a-ma-maniere.com/products/air-jordan-14-retro-black-white-university-blue): $205. High top sneakers.
+- [THE WHITAKER GROUP AND NEW BALANCE 740 WILLFUL BIAS FOR DISCOVERY](https://www.a-ma-maniere.com/products/new-balance-740-sea-salt): Sneakers, $120. Low top sneakers.
+- [A MA MANIÉRE X JORDAN BRAND LS TEE](https://www.a-ma-maniere.com/products/mens-a-ma-maniere-ls-tee): T-Shirts, $55. Experience the unbeatable combination of A Ma Maniére and Jordan Brand with this long sleeve t-shirt.
+- [DO NOT DUPLICATE BW 00S  "CLAY/NAVY"](https://www.a-ma-maniere.com/products/bw-00s-404-day-brown-clay): Sneakers, $140. Low top sneakers.
+- [A MA MANIÉRE SHORT SLEEVE T-SHIRT](https://www.a-ma-maniere.com/products/jordan-brand-a-ma-mani-re-short-sleeve-t-shirt-2): T-Shirts, $50. Unleash your personal style with A Ma Maniére x Jordan Brand classic short sleeve cotton t-shirt.
+- [NIKE AIR FORCE 1 '01](https://www.a-ma-maniere.com/products/nike-air-force-1-1): Sneakers, $150. Low top sneakers.
+- ["WILLFUL BIAS" FOR THE WHITAKER GROUP MADE IN USA 998](https://www.a-ma-maniere.com/products/jaide-x-made-in-usa-998-jade): Sneakers, $220. Low-top sneaker.
+- [NEW BALANCE ABZORB 1890](https://www.a-ma-maniere.com/products/twg-x-1890-star-burst): Sneakers, $108. Low top sneakers.
+- [AMM A LOGO FITTED](https://www.a-ma-maniere.com/products/new-era-amm-a-logo-fitted-3): Hats, $60. New Era x AMM woven baseball cap.
+- [A MA MANIÉRE SHORT SLEEVE T-SHIRT](https://www.a-ma-maniere.com/products/jordan-brand-a-ma-mani-re-short-sleeve-t-shirt): T-Shirts, $50. Unleash your personal style with A Ma Maniére x Jordan Brand classic short sleeve cotton t-shirt.
+
+## Collections
+- [Footwear](https://www.a-ma-maniere.com/collections/footwear)
+- [KENZO](https://www.a-ma-maniere.com/collections/kenzo): Kenzo launched its menswear line in 1983 - Epitomized as "West meets East," the brand mixes unique prints with an ethnic vibe, flowers, and many textures to blend natural Japanese influences with Parisian culture.
+- [VITAL MATERIAL](https://www.a-ma-maniere.com/collections/vital-material): Founded in Japan Vital Material is a company set to fully relish the bounties of nature and heighten the inner life force of human beings to the maximum, using select materials and manufacturing processes.
+- [RASSVET](https://www.a-ma-maniere.com/collections/rassvet): Founded in 2016 by Comme des Garcons alumni Gosha Rubchinskiy and skater Tolia Titaev, Rassvet is a brand making their way into the skateboarding industry.
+- [KIDSUPER STUDIOS](https://www.a-ma-maniere.com/collections/kid-super-studios): KidSuper is a creative collective specializing in clothing, paints, art shows, records music, and music videos.
+- [Accessories](https://www.a-ma-maniere.com/collections/accessories)
+- [A Ma Maniere x Jordan Apparel Collection](https://www.a-ma-maniere.com/collections/a-ma-maniere-x-jordan-apparel-collection)
+- [HENDER SCHEME](https://www.a-ma-maniere.com/collections/hender-scheme): Hender Scheme is a Tokyo-based brand specializing in artisanally-crafted footwear and leather goods.
+- [PUBLIC SCHOOL](https://www.a-ma-maniere.com/collections/public-school): PUBLIC SCHOOL is a New York story.
+- [JW ANDERSON](https://www.a-ma-maniere.com/collections/jw-anderson): Anderson founded his forward-thinking label in 2008, after pursuing a menswear course at the London College of Fashion.
+- [HERON PRESTON](https://www.a-ma-maniere.com/collections/heron-preston): San Fran native Heron Preston has quite the resume.
+- [IGNORED PRAYERS](https://www.a-ma-maniere.com/collections/ignored-prayers): Back in 2008 Ignored Prayers began as a forum for Scott Tepper and his friends to share their twisted sense of humor.
+- [Not For Print](https://www.a-ma-maniere.com/collections/not-for-print-1): Founded in 2016, Not For Print aims to contrast timeless luxury with its DIY process.
+- [ENFANTS RICHES DÉPRIMÉS](https://www.a-ma-maniere.com/collections/enfants-riches-deprimes): Enfants Riches Déprimés translates from French to “Depressed Rich Kids.”
+- [Puma](https://www.a-ma-maniere.com/collections/puma): Puma is a German company that designs and manufactures athletic and casual footwear, apparel and accessories.
+
+## Blog posts
+- [From Seed to Story: The Cotton Behind The Reclamation](https://www.a-ma-maniere.com/blogs/editorials/from-seed-to-story-the-cotton-behind-the-reclamation)
+- [Off-Season Locations & Hours](https://www.a-ma-maniere.com/blogs/editorials/off-season-locations-hours)
+- [The Stories of DC](https://www.a-ma-maniere.com/blogs/editorials/the-stories-of-dc)
+- [The A Ma Maniére 2023 Gift Guide](https://www.a-ma-maniere.com/blogs/editorials/the-a-ma-maniere-2023-gift-guide)
+- [Off-Season Is Now Open in Charlotte, NC and National Harbor, MD](https://www.a-ma-maniere.com/blogs/editorials/off-season-is-now-open-in-charlotte-nc-and-national-harbor-md)
+- [SPRING AUTHORITY](https://www.a-ma-maniere.com/blogs/editorials/spring-authority)
+- [THE ORIGINAL ISSUE. VOLUME 2](https://www.a-ma-maniere.com/blogs/editorials/the-original-issue-volume-2)
+- [THE ORIGINAL ISSUE. VOLUME 1](https://www.a-ma-maniere.com/blogs/editorials/the-original-issue)
+- [A Ma Maniére D.C. Named One of The New York Times’ 50 Best Clothing Stores in America](https://www.a-ma-maniere.com/blogs/editorials/the-new-york-times-50-best-clothing-stores-in-america)
+- [INTRODUCING ENTIRE STUDIOS AT A MA MANIÉRE](https://www.a-ma-maniere.com/blogs/editorials/introducing-entire-studios-at-a-ma-maniere)
+
+## Policies
+- [About](https://www.a-ma-maniere.com/pages/about-us-1)
+- [Frequently asked questions](https://www.a-ma-maniere.com/pages/help-center)
+- [Contact](https://www.a-ma-maniere.com/pages/contact-us)
+- [Contact](https://www.a-ma-maniere.com/policies/contact-information)
+- [Privacy policy](https://www.a-ma-maniere.com/policies/privacy-policy)
+- [Refund policy](https://www.a-ma-maniere.com/policies/refund-policy)
+- [Shipping](https://www.a-ma-maniere.com/policies/shipping-policy)
+- [Terms of service](https://www.a-ma-maniere.com/policies/terms-of-service)
