@@ -297,6 +297,87 @@
         "image_7w9enX",
         "image_kabC3n"
       ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-size: 42px;}"
+      ],
+      "name": "TRI BRAND SEC",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": false,
+        "desktop_row_height": 450,
+        "mobile_row_height": 420,
+        "section_width": "full",
+        "spacing": "xs",
+        "subheading": "",
+        "title": "",
+        "content": ""
+      }
+    },
+    "media_grid_BmKRxB": {
+      "type": "media-grid",
+      "blocks": {
+        "image_Yg3V8t": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/IMG_1234.jpg",
+            "column_count": "6",
+            "row_count": 2,
+            "title": "<strong>SONG FOR THE MUTE</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "SHOP NOW",
+            "link_url": "shopify://collections/song-for-the-mute",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_RBCqNX": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/IMG_1169.jpg",
+            "column_count": "6",
+            "row_count": 2,
+            "title": "<strong>SACAI</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "SHOP NOW",
+            "link_url": "shopify://collections/sacai",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#ffffff",
+            "overlay_opacity": 0
+          }
+        },
+        "image_jLegtp": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "color_scheme": "scheme-8162dd0c-fa88-4bf1-bd66-64023d583a3a",
+            "image": "shopify://shop_images/darkpark.png",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "<strong>darkpark</strong>",
+            "heading_tag": "h2",
+            "content": "",
+            "link_text": "shop now",
+            "link_url": "shopify://collections/darkpark",
+            "link_style": "solid",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_Yg3V8t",
+        "image_RBCqNX",
+        "image_jLegtp"
+      ],
       "custom_css": [
         "h2 {font-size: 42px;}"
       ],
@@ -888,64 +969,6 @@
         "content": ""
       }
     },
-    "media_grid_YiHh9b": {
-      "type": "media-grid",
-      "blocks": {
-        "image_JxwcxA": {
-          "type": "image",
-          "settings": {
-            "color_scheme": "scheme-1",
-            "image": "shopify://shop_images/jaetipsamm1.jpg",
-            "column_count": "6",
-            "row_count": 2,
-            "title": "",
-            "heading_tag": "h1",
-            "content": "<h1><strong>STARTED FROM THE SOIL</strong></h1>",
-            "link_text": "",
-            "link_url": "shopify://collections/new-era",
-            "link_style": "solid",
-            "text_position": "place-self-start-center text-center",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "image_hU9RQx": {
-          "type": "image",
-          "settings": {
-            "color_scheme": "scheme-1",
-            "image": "shopify://shop_images/jaetipsamm.jpg",
-            "column_count": "6",
-            "row_count": 2,
-            "title": "<strong>jae tips x Maniére</strong>",
-            "heading_tag": "h1",
-            "content": "",
-            "link_text": "shop noW",
-            "link_url": "shopify://collections/new-era",
-            "link_style": "solid",
-            "text_position": "place-self-start-center text-center",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        }
-      },
-      "block_order": [
-        "image_JxwcxA",
-        "image_hU9RQx"
-      ],
-      "disabled": true,
-      "name": "JAE TIPS",
-      "settings": {
-        "color_scheme": "",
-        "separate_section_with_border": false,
-        "desktop_row_height": 450,
-        "mobile_row_height": 420,
-        "section_width": "full",
-        "spacing": "xs",
-        "subheading": "",
-        "title": "",
-        "content": ""
-      }
-    },
     "blocks_xhmELd": {
       "type": "_blocks",
       "name": "Spacer",
@@ -1276,6 +1299,7 @@
     "slideshow_QGYQ6e",
     "blocks_NWMCyp",
     "media_grid_tM6W3f",
+    "media_grid_BmKRxB",
     "17956390958df22801",
     "178777566323e3268e",
     "blocks_twxA67",
@@ -1289,7 +1313,6 @@
     "176075966993f87866",
     "blocks_zLJRwf",
     "media_grid_38Mmew",
-    "media_grid_YiHh9b",
     "blocks_xhmELd",
     "image_with_text_PtnpPp",
     "featured_collections_KWmgFV",
