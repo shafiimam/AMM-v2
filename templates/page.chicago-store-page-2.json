@@ -760,7 +760,7 @@
           "type": "location",
           "settings": {
             "title": "Washington, D.C.",
-            "description": "<p>1214 H St NE, Washington, DC 20002, USA<br/>Ph: 202-290-3160<a href=\"/pages/a-ma-maniere-washington-dc-store\" title=\"A Ma Maniére Washington D.C. Store\">/pages/a-ma-maniere-washington-dc-store</a></p>"
+            "description": "<p><a href=\"/pages/a-ma-maniere-washington-dc-store\" title=\"A Ma Maniére Washington D.C. Store\">1214 H St NE, Washington, DC 20002, USA<br/>Ph: 202-290-3160</a></p>"
           }
         }
       },
