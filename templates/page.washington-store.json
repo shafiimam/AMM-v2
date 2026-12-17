@@ -35,7 +35,7 @@
         "richtext_KWCWDr": {
           "type": "richtext",
           "settings": {
-            "content": "<p>MON - SAT: 12:00 PM - 7:00 PM EST </p><p>SUN: 12:00 PM - 5:00 PM EST </p>"
+            "content": "<p>MON - SAT: 12:00 PM - 7:00 PM EST&nbsp;</p><p>SUN: 12:00 PM - 5:00 PM EST&nbsp;</p>"
           }
         },
         "heading_WbHVK6": {
@@ -74,7 +74,7 @@
         "mobile_text_position": "place-self-center text-center",
         "desktop_text_position": "sm:place-self-center sm:text-center",
         "overlay_color": "#000000",
-        "overlay_opacity": 55
+        "overlay_opacity": 30
       }
     },
     "rich_text_VcMXhH": {
@@ -104,6 +104,120 @@
         "content_width": "lg",
         "text_position": "center",
         "remove_vertical_spacing": false
+      }
+    },
+    "media_grid_zwpFni": {
+      "type": "media-grid",
+      "blocks": {
+        "image_gXtHPb": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "",
+            "image": "shopify://shop_images/amm-17.jpg",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_NJihCR": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "",
+            "image": "shopify://shop_images/amm-8.jpg",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_LxbcKR": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "",
+            "image": "shopify://shop_images/amm-13.jpg",
+            "column_count": "4",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_azTEQi": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-4",
+            "image": "shopify://shop_images/amm-3_0d15d02c-96fe-442b-b08b-e5823c9df8af.jpg",
+            "column_count": "6",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_yrWqzT": {
+          "type": "image",
+          "settings": {
+            "color_scheme": "scheme-4",
+            "image": "shopify://shop_images/amm-2_39333c0e-6869-4dbc-824c-a5cb523c0c8b.jpg",
+            "column_count": "6",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_gXtHPb",
+        "image_NJihCR",
+        "image_LxbcKR",
+        "image_azTEQi",
+        "image_yrWqzT"
+      ],
+      "name": "t:sections.media_grid.presets.media_grid.name",
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "desktop_row_height": 290,
+        "mobile_row_height": 180,
+        "section_width": "lg",
+        "spacing": "md",
+        "subheading": "",
+        "title": "",
+        "content": ""
       }
     },
     "map_with_text_zfmMKi": {
@@ -522,6 +636,7 @@
     "main",
     "image_with_text_overlay_UhmPUC",
     "rich_text_VcMXhH",
+    "media_grid_zwpFni",
     "map_with_text_zfmMKi",
     "reviews_slider_NJY6C3",
     "image_with_text_QNEjBt",
