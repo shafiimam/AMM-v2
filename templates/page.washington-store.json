@@ -542,21 +542,21 @@
           "type": "location",
           "settings": {
             "title": "Chicago",
-            "description": "<p>1144 W Washington Blvd Chicago, IL 60607, USA<br/>Ph: 312-265-0502</p>"
+            "description": "<p><a href=\"https://www.a-ma-maniere.com/pages/our-stores?view=chicago-store-page-2\" title=\"https://www.a-ma-maniere.com/pages/our-stores?view=chicago-store-page-2\">1144 W Washington Blvd Chicago, IL 60607, USA<br/>Ph: 312-265-0502</a></p>"
           }
         },
         "location_piNTD3": {
           "type": "location",
           "settings": {
             "title": "Atlanta",
-            "description": "<p>969 Marietta St NW #200, Atlanta, GA 30318, USA</p><p>Ph: 678-973-2116</p>"
+            "description": "<p><a href=\"/pages/a-ma-maniere-atlanta-store\" title=\"A Ma Maniére Atlanta Store\">969 Marietta St NW #200, Atlanta, GA 30318, USA</a></p><p><a href=\"/pages/a-ma-maniere-atlanta-store\" title=\"A Ma Maniére Atlanta Store\">Ph: 678-973-2116</a></p>"
           }
         },
         "location_kJYYEU": {
           "type": "location",
           "settings": {
             "title": "Houston",
-            "description": "<p>3300 Kirby Dr #6A, Houston, TX 77098, USA<br/>Ph: 713-640-5945</p>"
+            "description": "<p><a href=\"/pages/a-ma-maniere-houston-store\" title=\"A Ma Maniére Houston Store\">3300 Kirby Dr #6A, Houston, TX 77098, USA<br/>Ph: 713-640-5945</a></p>"
           }
         }
       },
