@@ -554,6 +554,13 @@
     "beach_location_banner_nGbcUy": {
       "type": "beach-location-banner",
       "blocks": {
+        "location_xqDGfA": {
+          "type": "location",
+          "settings": {
+            "title": "Chicago",
+            "description": "<p>1144 W Washington Blvd Chicago, IL 60607, USA<br/>Ph: 312-265-0502</p>"
+          }
+        },
         "location_piNTD3": {
           "type": "location",
           "disabled": true,
@@ -578,6 +585,7 @@
         }
       },
       "block_order": [
+        "location_xqDGfA",
         "location_piNTD3",
         "location_kJYYEU",
         "location_rE4pGP"

@@ -147,27 +147,13 @@
             "background": "rgba(0,0,0,0)",
             "text_color": ""
           }
-        },
-        "image_block_q6mYbV": {
-          "type": "image_block",
-          "settings": {
-            "title": "OFFERS PARKING",
-            "image": "shopify://shop_images/Frame_1000002060.png",
-            "link_target": "_self",
-            "button_style": "outline",
-            "text": "",
-            "url": "",
-            "background": "rgba(0,0,0,0)",
-            "text_color": ""
-          }
         }
       },
       "block_order": [
         "heading_7TAyH4",
         "richtext_baYYWk",
         "image_block_eWDJdQ",
-        "image_block_fgDmzU",
-        "image_block_q6mYbV"
+        "image_block_fgDmzU"
       ],
       "custom_css": [],
       "settings": {
@@ -423,18 +409,18 @@
     "beach_location_banner_nGbcUy": {
       "type": "beach-location-banner",
       "blocks": {
+        "location_kJYYEU": {
+          "type": "location",
+          "settings": {
+            "title": "Chicago",
+            "description": "<p>1144 W Washington Blvd Chicago, IL 60607, USA<br/>Ph: 312-265-0502</p>"
+          }
+        },
         "location_piNTD3": {
           "type": "location",
           "settings": {
             "title": "Atlanta",
             "description": "<p>969 Marietta St NW #200, Atlanta, GA 30318, USA<br/>Ph: 678-973-2116</p>"
-          }
-        },
-        "location_kJYYEU": {
-          "type": "location",
-          "settings": {
-            "title": "Houston",
-            "description": "<p>3300 Kirby Dr #6A, Houston, TX 77098, USA<br/>Ph: 713-640-5945</p>"
           }
         },
         "location_rE4pGP": {
@@ -446,8 +432,8 @@
         }
       },
       "block_order": [
-        "location_piNTD3",
         "location_kJYYEU",
+        "location_piNTD3",
         "location_rE4pGP"
       ],
       "settings": {

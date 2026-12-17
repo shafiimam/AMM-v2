@@ -423,6 +423,13 @@
     "beach_location_banner_nGbcUy": {
       "type": "beach-location-banner",
       "blocks": {
+        "location_rE4pGP": {
+          "type": "location",
+          "settings": {
+            "title": "Chicago",
+            "description": "<p>1144 W Washington Blvd Chicago, IL 60607, USA<br/>Ph: 312-265-0502</p>"
+          }
+        },
         "location_piNTD3": {
           "type": "location",
           "settings": {
@@ -436,19 +443,12 @@
             "title": "Houston",
             "description": "<p>3300 Kirby Dr #6A, Houston, TX 77098, USA<br/>Ph: 713-640-5945</p>"
           }
-        },
-        "location_rE4pGP": {
-          "type": "location",
-          "settings": {
-            "title": "Washington, D.C.",
-            "description": "<p>1214 H St NE, Washington, DC 20002, USA<br/>Ph: 202-290-3160</p>"
-          }
         }
       },
       "block_order": [
+        "location_rE4pGP",
         "location_piNTD3",
-        "location_kJYYEU",
-        "location_rE4pGP"
+        "location_kJYYEU"
       ],
       "settings": {
         "desktop_image": "shopify://shop_images/AMM_Store_Front_View_5bf1d6ae-79d2-49a0-8c40-69b02e0ee24a.png",
