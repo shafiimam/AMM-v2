@@ -127,7 +127,7 @@
       },
       "11457458326954202692": {
         "type": "shopify://apps/wingman/blocks/wingman-schema/01a260d8-fb27-7432-b0e2-b5314c4149db",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       }
     },
